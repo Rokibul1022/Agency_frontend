@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rokies Agency - Creative Digital Solutions | Web Design & Development</title>
+    <meta name="description" content="Rokies Agency delivers innovative web design, branding, and digital marketing solutions. Transform your business with our creative expertise and cutting-edge technology.">
+    <meta name="keywords" content="web design, digital agency, branding, marketing, creative solutions, web development, UI/UX design, digital transformation">
+    <link rel="canonical" href="https://rokiesagency.com/">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Cookie Consent -->
+    <div id="cookieConsent" class="cookie-consent">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+            <div class="cookie-buttons">
+                <button id="acceptCookies" class="btn-primary">Accept</button>
+                <a href="/cookies/" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" onclick="scrollToSection('home')">
+                    <img src="assets/images/logo.png" alt="Rokies Agency" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="/contact/" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="login-btn" onclick="openModal('loginModal')">Login</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">Creative Digital Solutions</h1>
+                <p class="hero-subtitle animate-fade-up delay-1">We transform ideas into stunning digital experiences that drive results and captivate audiences.</p>
+                <button class="cta-button animate-fade-up delay-2" onclick="scrollToSection('services')">
+                    Get Started <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="hero-visual animate-fade-left">
+                <div class="floating-card card-1">
+                    <i class="fas fa-palette"></i>
+                    <span>Design</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-code"></i>
+                    <span>Develop</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-rocket"></i>
+                    <span>Launch</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-container">
+                <div class="services-grid">
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('webDesignModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3>Web Design</h3>
+                            <p>Modern, responsive websites that convert visitors into customers.</p>
+                            <div class="service-price">Starting at $2,999</div>
+                            <button class="order-btn" data-service="web-design">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('brandingModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <h3>Branding</h3>
+                            <p>Complete brand identity solutions that make you stand out.</p>
+                            <div class="service-price">Starting at $1,999</div>
+                            <button class="order-btn" data-service="branding">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('marketingModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Digital Marketing</h3>
+                            <p>Strategic campaigns that drive traffic and boost conversions.</p>
+                            <div class="service-price">Starting at $1,499/mo</div>
+                            <button class="order-btn" data-service="marketing">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('developmentModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>Development</h3>
+                            <p>Custom web applications built with cutting-edge technology.</p>
+                            <div class="service-price">Starting at $4,999</div>
+                            <button class="order-btn" data-service="development">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('seoModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>SEO Optimization</h3>
+                            <p>Boost your search rankings and drive organic traffic to your website.</p>
+                            <div class="service-price">Starting at $899/mo</div>
+                            <button class="order-btn" data-service="seo">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('consultingModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3>Consulting</h3>
+                            <p>Strategic guidance and expert advice for your digital transformation.</p>
+                            <div class="service-price">Starting at $199/hr</div>
+                            <button class="order-btn" data-service="consulting">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('uiuxModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-pencil-ruler"></i>
+                            </div>
+                            <h3>UI/UX Design</h3>
+                            <p>Create intuitive and engaging user experiences that convert.</p>
+                            <div class="service-price">Starting at $2,499</div>
+                            <button class="order-btn" data-service="uiux">Make Order</button>
+                        </div>
+                    </div>
+                    <div class="service-box">
+                        <div class="service-card" onclick="openModal('contentModal')">
+                            <div class="service-icon">
+                                <i class="fas fa-pen-fancy"></i>
+                            </div>
+                            <h3>Content Creation</h3>
+                            <p>Compelling content that tells your story and engages your audience.</p>
+                            <div class="service-price">Starting at $599/mo</div>
+                            <button class="order-btn" data-service="content">Make Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" onclick="openModal('project1Modal')">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>E-commerce Platform</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>E-commerce Platform</h3>
+                        <p>Modern online store</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openModal('project2Modal')">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile App UI</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Mobile App UI</h3>
+                        <p>Intuitive user interface</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openModal('project3Modal')">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-globe"></i>
+                            <span>Corporate Website</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Corporate Website</h3>
+                        <p>Professional presence</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openModal('project4Modal')">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Online Store</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Online Store</h3>
+                        <p>E-commerce solution</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openModal('project5Modal')">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Analytics Dashboard</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Data visualization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Clients Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"Rokies Agency transformed our online presence completely. Their attention to detail and creative approach exceeded our expectations."</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Johnson</h4>
+                            <span>CEO, TechStart Inc.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Professional, creative, and results-driven. The team delivered exactly what we needed on time and within budget."</p>
+                        <div class="testimonial-author">
+                            <h4>Michael Chen</h4>
+                            <span>Founder, Digital Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Outstanding work! Our website traffic increased by 300% after the redesign. Highly recommend Rokies Agency."</p>
+                        <div class="testimonial-author">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Marketing Director, GrowthCo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-arrow prev" onclick="previousTestimonial()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="testimonial-nav">
+                    <button class="nav-dot active" onclick="showTestimonial(0)"></button>
+                    <button class="nav-dot" onclick="showTestimonial(1)"></button>
+                    <button class="nav-dot" onclick="showTestimonial(2)"></button>
+                </div>
+                <button class="testimonial-arrow next" onclick="nextTestimonial()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick turnaround times without compromising quality</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Reliable</h3>
+                    <p>Your data and projects are safe with our security measures</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock support for all your needs</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Award Winning</h3>
+                    <p>Recognized for excellence in digital creativity</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <h2 class="section-title">Our Process</h2>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery</h3>
+                        <p>We understand your goals and requirements</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Strategy</h3>
+                        <p>Create a tailored plan for your project</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Design</h3>
+                        <p>Craft beautiful and functional designs</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Launch</h3>
+                        <p>Deploy and optimize for success</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Get the latest insights and tips delivered to your inbox.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Rokies Agency</h3>
+                    <p>Creating digital experiences that inspire and convert.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/privacy/">Privacy Policy</a></li>
+                        <li><a href="/terms/">Terms of Service</a></li>
+                        <li><a href="/cookies/">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rokies Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="webDesignModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('webDesignModal')">&times;</span>
+            <h2>Web Design</h2>
+            <p>We create stunning, responsive websites that not only look amazing but also drive conversions. Our design process focuses on user experience, modern aesthetics, and performance optimization.</p>
+            <ul>
+                <li>Responsive Design</li>
+                <li>User Experience Optimization</li>
+                <li>Performance Focused</li>
+                <li>SEO Ready</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="brandingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('brandingModal')">&times;</span>
+            <h2>Branding</h2>
+            <p>Build a memorable brand identity that resonates with your audience. From logo design to complete brand guidelines, we help you stand out in the market.</p>
+            <ul>
+                <li>Logo Design</li>
+                <li>Brand Guidelines</li>
+                <li>Visual Identity</li>
+                <li>Brand Strategy</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="marketingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('marketingModal')">&times;</span>
+            <h2>Digital Marketing</h2>
+            <p>Grow your business with data-driven marketing strategies. We help you reach the right audience at the right time with compelling campaigns.</p>
+            <ul>
+                <li>Social Media Marketing</li>
+                <li>Content Strategy</li>
+                <li>SEO Optimization</li>
+                <li>PPC Campaigns</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="developmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('developmentModal')">&times;</span>
+            <h2>Development</h2>
+            <p>Custom web applications built with the latest technologies. We create scalable, secure, and high-performance solutions tailored to your needs.</p>
+            <ul>
+                <li>Custom Web Apps</li>
+                <li>E-commerce Solutions</li>
+                <li>API Development</li>
+                <li>Database Design</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="seoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('seoModal')">&times;</span>
+            <h2>SEO Optimization</h2>
+            <p>Improve your search engine rankings and increase organic traffic with our comprehensive SEO strategies and proven techniques.</p>
+            <ul>
+                <li>Keyword Research & Analysis</li>
+                <li>On-Page Optimization</li>
+                <li>Technical SEO Audit</li>
+                <li>Content Strategy</li>
+                <li>Link Building</li>
+                <li>Performance Monitoring</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="consultingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('consultingModal')">&times;</span>
+            <h2>Consulting</h2>
+            <p>Get expert guidance on your digital strategy, technology decisions, and business growth with our experienced consultants.</p>
+            <ul>
+                <li>Digital Strategy Planning</li>
+                <li>Technology Assessment</li>
+                <li>Business Process Optimization</li>
+                <li>Market Analysis</li>
+                <li>Growth Strategy</li>
+                <li>Implementation Roadmap</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="uiuxModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('uiuxModal')">&times;</span>
+            <h2>UI/UX Design</h2>
+            <p>Create beautiful, intuitive user interfaces and seamless user experiences that drive engagement and conversions.</p>
+            <ul>
+                <li>User Research & Analysis</li>
+                <li>Wireframing & Prototyping</li>
+                <li>Visual Design</li>
+                <li>Interaction Design</li>
+                <li>Usability Testing</li>
+                <li>Design Systems</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="contentModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('contentModal')">&times;</span>
+            <h2>Content Creation</h2>
+            <p>Engaging content that tells your brand story, connects with your audience, and drives meaningful results.</p>
+            <ul>
+                <li>Blog Writing & Articles</li>
+                <li>Website Copywriting</li>
+                <li>Social Media Content</li>
+                <li>Video Scripts</li>
+                <li>Email Campaigns</li>
+                <li>Content Strategy</li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <!-- Portfolio Modals -->
+    <div id="project1Modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project1Modal')">&times;</span>
+            <h2>E-commerce Platform</h2>
+            <p>A modern, fully-featured e-commerce platform with advanced filtering, secure payments, and inventory management.</p>
+            <div class="project-details">
+                <h4>Technologies Used:</h4>
+                <p>React, Node.js, MongoDB, Stripe API</p>
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Advanced product filtering</li>
+                    <li>Secure payment processing</li>
+                    <li>Real-time inventory tracking</li>
+                    <li>Admin dashboard</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="project2Modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project2Modal')">&times;</span>
+            <h2>Mobile App UI</h2>
+            <p>Intuitive mobile application interface designed for maximum user engagement and seamless navigation.</p>
+            <div class="project-details">
+                <h4>Design Tools:</h4>
+                <p>Figma, Adobe XD, Principle</p>
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Intuitive navigation</li>
+                    <li>Dark/Light mode</li>
+                    <li>Micro-interactions</li>
+                    <li>Accessibility focused</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="project3Modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project3Modal')">&times;</span>
+            <h2>Corporate Website</h2>
+            <p>Professional corporate website with content management system and multi-language support.</p>
+            <div class="project-details">
+                <h4>Technologies Used:</h4>
+                <p>WordPress, PHP, MySQL, SCSS</p>
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Content Management System</li>
+                    <li>Multi-language support</li>
+                    <li>SEO optimized</li>
+                    <li>Performance optimized</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="project4Modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project4Modal')">&times;</span>
+            <h2>Online Store</h2>
+            <p>Complete e-commerce solution with payment integration and inventory management.</p>
+            <div class="project-details">
+                <h4>Technologies Used:</h4>
+                <p>Shopify, JavaScript, CSS3, Payment APIs</p>
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Payment Gateway Integration</li>
+                    <li>Inventory Management</li>
+                    <li>Order Tracking</li>
+                    <li>Customer Dashboard</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="project5Modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('project5Modal')">&times;</span>
+            <h2>Analytics Dashboard</h2>
+            <p>Real-time data visualization dashboard with interactive charts and reporting features.</p>
+            <div class="project-details">
+                <h4>Technologies Used:</h4>
+                <p>React, D3.js, Node.js, MongoDB</p>
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Real-time Data Updates</li>
+                    <li>Interactive Charts</li>
+                    <li>Custom Reports</li>
+                    <li>Data Export</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content auth-modal">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" onclick="switchAuthTab('login')">Login</button>
+                    <button class="auth-tab" onclick="switchAuthTab('signup')">Sign Up</button>
+                </div>
+                
+                <form id="loginForm" class="auth-form active">
+                    <h2>Welcome Back</h2>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Login</button>
+                </form>
+                
+                <form id="signupForm" class="auth-form">
+                    <h2>Create Account</h2>
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('orderModal')">&times;</span>
+            <h2>Place Your Order</h2>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label>Service</label>
+                    <input type="text" id="orderService" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Project Title</label>
+                    <input type="text" placeholder="Enter project title" required>
+                </div>
+                <div class="form-group">
+                    <label>Budget Range</label>
+                    <select required>
+                        <option value="">Select budget</option>
+                        <option value="1000-5000">$1,000 - $5,000</option>
+                        <option value="5000-10000">$5,000 - $10,000</option>
+                        <option value="10000+">$10,000+</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Project Description</label>
+                    <textarea placeholder="Describe your project requirements" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Timeline</label>
+                    <select required>
+                        <option value="">Select timeline</option>
+                        <option value="1-2weeks">1-2 weeks</option>
+                        <option value="3-4weeks">3-4 weeks</option>
+                        <option value="1-2months">1-2 months</option>
+                        <option value="3months+">3+ months</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Submit Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard Modal -->
+    <div id="trackingModal" class="modal">
+        <div class="modal-content dashboard-modal">
+            <span class="close" onclick="closeModal('trackingModal')">&times;</span>
+            <div class="dashboard-header">
+                <h2>Dashboard</h2>
+                <div class="user-info">
+                    <span id="userName">Welcome, User!</span>
+                    <button class="logout-btn" onclick="logout()">Logout</button>
+                </div>
+            </div>
+            
+            <div class="dashboard-tabs">
+                <button class="dash-tab active" onclick="switchDashTab('orders')">My Orders</button>
+                <button class="dash-tab" onclick="switchDashTab('profile')">Profile</button>
+                <button class="dash-tab" onclick="switchDashTab('support')">Support</button>
+            </div>
+            
+            <div id="ordersTab" class="dash-content active">
+                <div class="orders-summary">
+                    <div class="summary-card">
+                        <h4>Total Orders</h4>
+                        <span id="totalOrders">0</span>
+                    </div>
+                    <div class="summary-card">
+                        <h4>In Progress</h4>
+                        <span id="activeOrders">0</span>
+                    </div>
+                    <div class="summary-card">
+                        <h4>Completed</h4>
+                        <span id="completedOrders">0</span>
+                    </div>
+                </div>
+                
+                <div id="ordersList">
+                    <p class="no-orders">No orders found. Place your first order!</p>
+                </div>
+            </div>
+            
+            <div id="profileTab" class="dash-content">
+                <div class="profile-section">
+                    <h3>Profile Information</h3>
+                    <form id="profileForm">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="profileName" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="profileEmail" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" id="profilePhone" placeholder="Enter phone number">
+                        </div>
+                        <div class="form-group">
+                            <label>Company</label>
+                            <input type="text" id="profileCompany" placeholder="Company name">
+                        </div>
+                        <button type="submit" class="submit-btn">Update Profile</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div id="supportTab" class="dash-content">
+                <div class="support-section">
+                    <h3>Need Help?</h3>
+                    <div class="support-options">
+                        <div class="support-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email Support</h4>
+                            <p>support@rokiesagency.com</p>
+                        </div>
+                        <div class="support-card">
+                            <i class="fas fa-phone"></i>
+                            <h4>Phone Support</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                        <div class="support-card">
+                            <i class="fas fa-comments"></i>
+                            <h4>Live Chat</h4>
+                            <p>Available 24/7</p>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-support">
+                        <h4>Quick Support Request</h4>
+                        <form id="supportForm">
+                            <div class="form-group">
+                                <select required>
+                                    <option value="">Select issue type</option>
+                                    <option value="order">Order Related</option>
+                                    <option value="technical">Technical Issue</option>
+                                    <option value="billing">Billing Question</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Describe your issue..." required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Request</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Popup -->
+    <div id="successPopup" class="success-popup">
+        <div class="success-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Success!</h3>
+            <p id="successMessage">Thank you for subscribing to our newsletter!</p>
+            <button onclick="closeSuccessPopup()">Close</button>
+        </div>
+    </div>
+
+    <!-- AI Chatbot -->
+    <div id="chatbot" class="chatbot">
+        <div class="chatbot-header" onclick="toggleChatbot()">
+            <div class="chatbot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chatbot-info">
+                <h4>AI Assistant</h4>
+                <span class="status online">Online</span>
+            </div>
+            <div class="chatbot-toggle">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+        
+        <div class="chatbot-body">
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hi! I'm your AI assistant. How can I help you today?</p>
+                        <div class="quick-actions">
+                            <button onclick="sendQuickMessage('pricing')">Get Pricing</button>
+                            <button onclick="sendQuickMessage('services')">Our Services</button>
+                            <button onclick="sendQuickMessage('quote')">Get Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="typing-indicator" id="typingIndicator">
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            
+            <div class="chatbot-input">
+                <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChatKeyPress(event)">
+                <button onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
